@@ -1,0 +1,1 @@
+-r course-registration-ai-assessment/requirements.txt
